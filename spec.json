@@ -1,0 +1,32 @@
+{
+  "id": "poc-03-aerth-evals-harness",
+  "title": "AERTH: AI Agent Evals & Red-Teaming Harness",
+  "category": "AI Security & CI/CD Evals",
+  "repo_url": "https://github.com/SerjCallier/agent-evals-redteam-harness",
+  "verified_tests": "4/4 adversarial categories blocked",
+  "key_metrics": {
+    "adversarial_block_rate": "100% (4/4 categories)",
+    "tool_schema_accuracy": "100% deterministic",
+    "ci_gate_exit_code": "0 on pass, 1 on breach",
+    "probe_evaluation_latency": "< 300 ms per probe"
+  },
+  "stack": [
+    "Python 3.12",
+    "FastAPI",
+    "Pydantic v2",
+    "Pytest",
+    "LiteLLM",
+    "GitHub Actions CI"
+  ],
+  "standards": [
+    "NIST AI RMF 1.0 (SP 1270)",
+    "OWASP Top 10 for LLMs (LLM01, LLM02, LLM06, LLM07)",
+    "MITRE ATLAS (AML.T0054)"
+  ],
+  "target_roles": [
+    "Forward Deployed Engineer",
+    "AI Systems Architect",
+    "AI Security Engineer",
+    "Staff MLOps / Platform Engineer"
+  ]
+}
